@@ -1,44 +1,43 @@
 {
-  "name": "mnemonica-react-slides",
-  "version": "1.0.0",
-  "description": "presentations framework based on react+mdx & mnemonica",
-  "keywords": [
-    "mnemonica",
-    "react",
-    "starter",
-    "slides",
-    "MDX"
-  ],
-  "main": "src/index.js",
+  "name": "vite-slides",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "./gen.sh && vite",
+    "build": "./gen.sh && tsc && vite build && cp -r ./slides ../docs/slides",
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
+    "preview": "vite preview"
+  },
   "dependencies": {
-    "@mdx-js/mdx": "^1.6.6",
-    "@mdx-js/react": "^1.6.6",
-    "@mdx-js/runtime": "^1.6.6",
-    "@theme-ui/presets": "^0.3.0",
-    "@theme-ui/prism": "^0.3.0",
-    "d3": "^5.15.0",
-    "express": "^4.17.1",
-    "magic-snowflakes": "^4.1.5",
-    "mnemonica": "^0.9.89",
-    "react": "^16.12.0",
-    "react-dom": "^16.12.0",
-    "react-scripts": "^3.4.0",
-    "spectacle": "^5.8.0",
-    "theme-ui": "^0.3.1"
+    "@emotion/react": "^11.11.4",
+    "@mdx-js/mdx": "^3.0.1",
+    "@mdx-js/react": "^3.0.1",
+    "@mdx-js/rollup": "^3.0.1",
+    "@mdx-js/runtime": "^1.6.22",
+    "@rollup/plugin-babel": "^6.0.4",
+    "@theme-ui/mdx": "^0.16.2",
+    "@theme-ui/presets": "^0.16.2",
+    "@theme-ui/prism": "^0.16.2",
+    "d3": "^7.9.0",
+    "magic-snowflakes": "^6.3.0",
+    "mnemonica": "^0.9.982",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "theme-ui": "^0.16.2",
+    "ts-node": "^10.9.2",
+    "typeomatica": "^0.3.34"
   },
   "devDependencies": {
-    "typescript": "^3.9.5"
-  },
-  "scripts": {
-    "start": "react-scripts start",
-    "build": "rm -r ./docs && PUBLIC_URL=/slider react-scripts build && mv ./build ./docs",
-    "test": "react-scripts test --env=jsdom",
-    "eject": "react-scripts eject"
-  },
-  "browserslist": [
-    ">0.2%",
-    "not dead",
-    "not ie <= 11",
-    "not op_mini all"
-  ]
+    "@types/react": "^18.2.79",
+    "@types/react-dom": "^18.2.25",
+    "@typescript-eslint/eslint-plugin": "^7.7.0",
+    "@typescript-eslint/parser": "^7.7.0",
+    "@vitejs/plugin-react": "^4.2.1",
+    "eslint": "^8.57.0",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-react-refresh": "^0.4.6",
+    "typescript": "^5.4.5",
+    "vite": "^5.2.10"
+  }
 }

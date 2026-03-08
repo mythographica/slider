@@ -1,9 +1,9 @@
-rm public/slides-example/list.txt
-names=$(ls ./public/slides-example/ | grep -E '\.(json|md|mdx)')
+rm slides/list.txt
+names=$(ls ./slides/ | grep -E '\.(json|md|mdx|txt)')
 for t in $names; do {
-	name=$(echo ./public/slides-example/$t)
+	name=$(echo ./slides/$t)
 #	count=$(grep -E '(-----|\},\{|\}, \{)' -- $name | wc -l)
 	count=$(grep -E '(-----|\},\{)' -- $name | wc -l)
-	echo $t $count >> public/slides-example/list.txt
+	echo $t $count >> ./slides/list.txt
 }; done
-cat ./public/slides-example/list.txt
+cat ./slides/list.txt

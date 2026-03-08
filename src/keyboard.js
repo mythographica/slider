@@ -6,7 +6,7 @@ const wrapErrored = function (method) {
 		} else {
 			method();
 		}
-	}
+	};
 };
 
 
@@ -26,6 +26,8 @@ export default function () {
 
 	const listener = new window.keypress.Listener();
 
+	listener.simple_combo('home', w(slidePrev));
+	listener.simple_combo('end', w(slideNext));
 	listener.simple_combo('left', w(slidePrev));
 	listener.simple_combo('right', w(slideNext));
 	listener.simple_combo('space', w(slideNext));
@@ -36,19 +38,8 @@ export default function () {
 		unsetErrored();
 	});
 
-	/*
-	window.onkeyup = function (event) {
-		
-		const {
-			keyCode
-		} = event;
-		
-		const where = CODES[keyCode];
-		if (typeof app[where] === 'function') {
-			app[where]();
-		}
-		
-	};
-	*/
+	// window.document.onclick = function () {
+	// 	app.clickNext();
+	// };
 
-};
+}

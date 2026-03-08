@@ -39,9 +39,6 @@ body {
   display: none;
 }
 
-#snowflakes-container .snowflake{
-  color: white;
-}
 
 #snowflakes-link {
   color: white;
@@ -83,15 +80,24 @@ progress {
 
 .Slide .Title h1 {
   font-weight: 700;
-  font-size: 12vh;
-  margin-top: 32vh;
+  font-size: 15vh;
+  margin-top: 25vh;
   color: steelblue;
 }
 
-.Slide .Title .subtitle {
+.SlideContent .Title .subtitle {
   margin-top: -10vh;
+  font-size: 5vh;
   color: orange;
 }
+
+.Slide .Title2 h1 {
+  font-weight: 700;
+  font-size: 12vh;
+  margin-top: 25vh;
+  color: steelblue;
+}
+
 
 .Slide .StarterSlide {
   display: block;
@@ -102,7 +108,7 @@ progress {
 .Slide .StarterSlide h1 {
   font-weight: 700;
   font-size: 12vh;
-  margin-top: 32vh;
+  margin-top: 37vh;
   color: slategray;
 }
 
@@ -147,15 +153,15 @@ progress {
 	position: absolute;
 	right: 0vw;
 	top: -10vh;
-	font-size: 100vh;
+	font-size: 57vh;
 	color:rgb(67, 45, 190);
 }
 
 .Slide h1.borderline2 {
 	position: absolute;
 	right: -11vw;
-	top: -10vh;
-	font-size: 100vh;
+	top: -85vh;
+	font-size: 50vh;
 	color:rgb(67, 45, 190);
 }
 
@@ -182,7 +188,7 @@ progress {
 
 .Slide .prism-code {
   padding-left: 5vw;
-  font-size: 2vh !important;
+  font-size: 5vh !important;
 }
 
 .Slide .language-javascript {
@@ -201,6 +207,13 @@ progress {
   padding: 0.1vh 0 0 2vw;
   margin: 0;
 }
+
+.SlideContent button {
+  position: absolute;
+  background-color: red;
+  top: 5vh;
+  left: 93vw;
+} 
 
 .Slide .codegiantshift {
   font-size: 7vh !important;
@@ -222,20 +235,26 @@ progress {
 
 .Slide .codemediumshift {
   font-size: 4.2vh !important;
-  padding: 0.1vh 0 0 11vw;
+  padding: 0.1vh 0 0 8vw;
   margin: 0;
 }
 
 .Slide .codemedium {
-  font-size: 4.2vh !important;
   padding: 0.1vh 0 0 5vw;
   margin: 0;
 }
 
+.Slide .codemedium pre {
+  font-size: 4vh !important;
+}
+
 .Slide .codesmall {
-  font-size: 3vh !important;
-  padding: 0.1vh 0 0 5vw;
+  padding: 0 0 0 5vw;
   margin: 0;
+}
+
+.Slide .codesmall pre {
+  font-size: 3.2vh !important;
 }
 
 .Slide .codesmallshift {
@@ -424,8 +443,8 @@ progress {
 }
 
 #chartAbs2 {
-  position: absolute;
-  top: 27vh;
+  position: absolute !important;
+  top: 14vh;
   width: 89vw;
   height: 30vh;
 }
